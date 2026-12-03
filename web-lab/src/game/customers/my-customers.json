@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "和服小春",
+    "intro": "剛逛完清水寺，還穿著和服",
+    "budget": 120,
+    "wants": ["招牌鍋貼", "紅茶"],
+    "hates": "韭菜鍋貼",
+    "days": [1, 2, 3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "吃飽了，繼續去拍照！",
+      "hated_on_menu": "韭菜味會沾到和服，不行",
+      "not_on_menu": "沒有招牌鍋貼？好可惜",
+      "sold_out": "賣完了？我拍照拍太久了",
+      "too_expensive": "比和服租金還貴，算了"
+    }
+  },
+  {
+    "name": "背包客阿哲",
+    "intro": "走完千本鳥居，腿軟又餓",
+    "budget": 100,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": null,
+    "days": [2, 3, 5],
+    "count": 8,
+    "lines": {
+      "bought": "補滿體力，再爬一座山！",
+      "hated_on_menu": "沒有討厭的，隨便啦",
+      "not_on_menu": "沒有玉米鍋貼喔？",
+      "sold_out": "爬完山下來就賣完了…",
+      "too_expensive": "背包客的錢包撐不住"
+    }
+  },
+  {
+    "name": "嵐山美咲",
+    "intro": "嵐山散步完，想吃清爽的",
+    "budget": 145,
+    "wants": ["韭菜鍋貼", "豆漿"],
+    "hates": "玉米鍋貼",
+    "days": [1, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "清爽又好吃，像在嵐山野餐",
+      "hated_on_menu": "玉米鍋貼？我不吃這個",
+      "not_on_menu": "韭菜鍋貼沒上架，下次吧",
+      "sold_out": "來晚了，被搶光了",
+      "too_expensive": "這價錢我要再想想"
+    }
+  }
+]
